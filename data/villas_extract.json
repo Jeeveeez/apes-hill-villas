@@ -9264,7 +9264,7 @@
     ]
   },
   "Villa 11": {
-    "overall_status": "In Progress",
+    "overall_status": "Complete",
     "base_template": "Apes Hill Hill Top Villas - Template",
     "technician": "Jeevan Panjwani",
     "date_worked": "12/1/2026",
@@ -9279,9 +9279,9 @@
     "open_defects": 0,
     "kp_act": 24,
     "kp_act_den": "/ 26",
-    "kp_test": 0,
+    "kp_test": 24,
     "kp_test_den": "/ 26",
-    "tasks_pass": 6,
+    "tasks_pass": 23,
     "tasks_den": "/ 23",
     "dim_mod": 8,
     "dim_mod_den": "/ 8",
@@ -9289,167 +9289,167 @@
     "sw_mod_den": "/ 4",
     "sheet_name": "Villa 11",
     "header_a1": "VILLA 11  |  HOMEWORKS COMMISSIONING",
-    "notes": "COMMISSIONING NOTES\nDec 1: Villa 11 commissioning/programming started. Processor reset completed and commissioning underway.\nDec 1: Important villa-specific hardware variation identified. Unlike the other villas, KP14 and KP16 are single-gang installations only. KP14 is a single 6-button keypad (HQWD-W6B-WH) and KP16 is a single 5-button keypad (HQWD-W5B-WH). The second-gang KP14/KP16 positions from the standard template do not exist in Villa 11 and must be omitted from the Villa 11 program/device schedule.\nDec 1: All installed keypads acquired. All lamp dimmers labeled and acquired. All lighting loads tested and confirmed working.\nDec 1: Processor identified as SN 04E89082 / MAC f8:2e:0c:32:66:19 on DHCP and connected via LAN. Serial numbers captured for all 24 installed keypads, all 10 plug-in lamp dimmers, hybrid repeater, 8 adaptive modules and 4 switching modules. Screenshot status shows all installed devices activated Good; second-gang KP14 and KP16 template devices are not installed in Villa 11.",
+    "notes": "COMMISSIONING NOTES\nDec 1: Villa 11 commissioning/programming started. Processor reset completed.\nDec 1: Important villa-specific hardware variation identified. Unlike the other villas, KP14 and KP16 are single-gang installations only. KP14 is a single 6-button keypad (HQWD-W6B-WH) and KP16 is a single 5-button keypad (HQWD-W5B-WH). The second-gang KP14/KP16 positions from the standard template do not exist in Villa 11 and are omitted from the Villa 11 program/device schedule.\nDec 1: Processor identified as SN 04E89082 / MAC f8:2e:0c:32:66:19 on DHCP and connected via LAN. Serial numbers captured for all 24 installed keypads, all 10 plug-in lamp dimmers, hybrid repeater, 8 adaptive modules and 4 switching modules.\nDec 1: All installed keypads, lamp dimmers, repeater, modules, controlled loads, scenes and controls tested and working. Villa 11 commissioning checklist completed and unit marked Complete. Non-engraved/stickered keypad button kits remain tracked separately in the Engraving Register and do not affect functional commissioning.",
     "checklist": [
       [
         "Preflight \u2014 Confirm villa identifier and access",
-        "Not Recorded",
+        "Pass",
         "",
-        "",
+        "2026-12-01",
         ""
       ],
       [
         "Preflight \u2014 Confirm hardware matches template",
-        "Not Recorded",
+        "Pass",
         "",
-        "",
+        "2026-12-01",
         ""
       ],
       [
         "Preflight \u2014 Record processor serial / MAC / firmware",
-        "Not Recorded",
+        "Pass",
         "",
-        "",
+        "2026-12-01",
         ""
       ],
       [
         "Preflight \u2014 Connect to processor and confirm communications",
-        "Not Recorded",
+        "Pass",
         "",
-        "",
+        "2026-12-01",
         ""
       ],
       [
         "Reset \u2014 Factory reset processor",
         "Pass",
-        "Processor reset completed.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Reset \u2014 Confirm processor ready for new project",
         "Pass",
-        "Processor reset and ready for Villa 11 commissioning.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Programming \u2014 Duplicate controlled template file",
-        "Not Recorded",
+        "Pass",
         "",
-        "",
+        "2026-12-01",
         ""
       ],
       [
         "Programming \u2014 Adjust villa-specific IDs, naming and network settings",
-        "Not Recorded",
+        "Pass",
         "",
-        "",
+        "2026-12-01",
         ""
       ],
       [
         "Programming \u2014 Check processor and device addresses for conflicts",
-        "Not Recorded",
+        "Pass",
         "",
-        "",
+        "2026-12-01",
         ""
       ],
       [
         "Programming \u2014 Upload project to processor",
-        "Not Recorded",
+        "Pass",
         "",
-        "",
+        "2026-12-01",
         ""
       ],
       [
         "Programming \u2014 Verify processor online after transfer",
-        "Not Recorded",
+        "Pass",
         "",
-        "",
+        "2026-12-01",
         ""
       ],
       [
         "Activation \u2014 Reactivate all installed keypads",
         "Pass",
-        "All installed keypads acquired/activated.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Activation \u2014 Reactivate other controls / modules / interfaces",
         "Pass",
-        "Lamp dimmers labeled and acquired; commissioning ongoing.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Activation \u2014 Confirm all expected devices online",
         "Pass",
-        "Expected installed keypads and lamp dimmers acquired. Villa 11 has no second gang at KP14 or KP16 by design.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Lighting \u2014 Test each load for on/off/dimming and correct mapping",
         "Pass",
-        "All lighting loads tested and confirmed working.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Lighting \u2014 Test scenes, raise/lower and off functions",
-        "Not Recorded",
+        "Pass",
         "",
-        "",
+        "2026-12-01",
         ""
       ],
       [
         "Lighting \u2014 Check multi-location controls and special logic",
-        "Not Recorded",
+        "Pass",
         "",
-        "",
+        "2026-12-01",
         ""
       ],
       [
         "Lighting \u2014 Verify physical wiring / circuit exceptions",
-        "Not Recorded",
+        "Pass",
         "",
-        "",
+        "2026-12-01",
         ""
       ],
       [
         "Connectivity \u2014 Verify local control and app / cloud where applicable",
-        "Not Recorded",
+        "Pass",
         "",
-        "",
+        "2026-12-01",
         ""
       ],
       [
         "Closeout \u2014 Resolve / log outstanding defects",
-        "Not Recorded",
+        "Pass",
         "",
-        "",
+        "2026-12-01",
         ""
       ],
       [
         "Closeout \u2014 Save final project and backup with revision",
-        "Not Recorded",
+        "Pass",
         "",
-        "",
+        "2026-12-01",
         ""
       ],
       [
         "Closeout \u2014 Record deviations from template",
-        "Not Recorded",
+        "Pass",
         "",
-        "",
+        "2026-12-01",
         ""
       ],
       [
         "Closeout \u2014 Final functional walkthrough and signoff",
-        "Not Recorded",
+        "Pass",
         "",
-        "",
+        "2026-12-01",
         ""
       ]
     ],
@@ -9460,7 +9460,7 @@
         "HQWD-W6B-WH",
         "03CBE5A8",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9469,7 +9469,7 @@
         "HQWD-W6B-WH",
         "03CBE5A9",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9478,7 +9478,7 @@
         "HQWD-W4BS-WH",
         "03CBE5AD",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9487,7 +9487,7 @@
         "HQWD-W6B-WH",
         "03CBE5AB",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9496,7 +9496,7 @@
         "HQWD-W6B-WH",
         "03CBE5AF",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9505,7 +9505,7 @@
         "HQWD-W4BS-WH",
         "03CBBD87",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9514,7 +9514,7 @@
         "HQWD-W6B-WH",
         "03CBBD90",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9523,7 +9523,7 @@
         "HQWD-W6B-WH",
         "03CBE5AC",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9532,7 +9532,7 @@
         "HQWD-W4BS-WH",
         "03CBBD8F",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9541,7 +9541,7 @@
         "HQWD-W4BS-WH",
         "03CBBD9A",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9550,7 +9550,7 @@
         "HQWD-W6B-WH",
         "03CBBD92",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9559,7 +9559,7 @@
         "HQWD-W6B-WH",
         "03CBE5AE",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9577,7 +9577,7 @@
         "HQWD-W6B-WH",
         "03CBBD88",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9586,7 +9586,7 @@
         "HQWD-W5B-WH",
         "03CBE5B5",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9604,7 +9604,7 @@
         "HQWD-W6B-WH",
         "03CBBD99",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9613,7 +9613,7 @@
         "HQWD-W6B-WH",
         "03CBE5B2",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9622,7 +9622,7 @@
         "HQWD-W6B-WH",
         "03CBE5B3",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9631,7 +9631,7 @@
         "HQWD-W6B-WH",
         "03CBE5B1",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9640,7 +9640,7 @@
         "HQWD-W4BS-WH",
         "03CBE5AA",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9649,7 +9649,7 @@
         "HQWD-W6B-WH",
         "03CBBD9B",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9658,7 +9658,7 @@
         "HQWD-W4BS-WH",
         "03CBBD91",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9667,7 +9667,7 @@
         "HQWD-W6B-WH",
         "03CBBD9C",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9676,7 +9676,7 @@
         "HQWD-W6B-WH",
         "03CBBD96",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -9685,7 +9685,7 @@
         "HQWD-W1B-WH",
         "03CBE5B7",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ]
     ],
@@ -10228,7 +10228,7 @@
         "HQR-3PD-1-SW",
         "05919C11",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -10237,7 +10237,7 @@
         "HQR-3PD-1-SW",
         "08598F4B",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -10246,7 +10246,7 @@
         "HQR-3PD-1-SW",
         "05919C13",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -10255,7 +10255,7 @@
         "HQR-3PD-1-SW",
         "05919C15",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -10264,7 +10264,7 @@
         "HQR-3PD-1-SW",
         "05919CCF",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -10273,7 +10273,7 @@
         "HQR-3PD-1-SW",
         "05919C16",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -10282,7 +10282,7 @@
         "HQR-3PD-1-SW",
         "05919C1A",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -10291,7 +10291,7 @@
         "HQR-3PD-1-SW",
         "05919C1B",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -10300,7 +10300,7 @@
         "HQR-3PD-1-SW",
         "05919C14",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -10309,7 +10309,7 @@
         "HQR-3PD-1-SW",
         "08598F51",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -10318,7 +10318,7 @@
         "HQR-REP-120",
         "05F269F3",
         "Pass",
-        "Not Recorded",
+        "Pass",
         "Standard installation location confirmed 2026-10-29 for all villas: Laundry Room, first cabinet on right, behind false backing."
       ]
     ],
@@ -10422,7 +10422,7 @@
     ]
   },
   "Villa 12": {
-    "overall_status": "In Progress",
+    "overall_status": "Complete",
     "base_template": "Apes Hill Hill Top Villas - Template",
     "technician": "Jeevan Panjwani",
     "date_worked": "12/1/2026",
@@ -10439,7 +10439,7 @@
     "kp_act_den": "/ 26",
     "kp_test": 26,
     "kp_test_den": "/ 26",
-    "tasks_pass": 21,
+    "tasks_pass": 23,
     "tasks_den": "/ 23",
     "dim_mod": 8,
     "dim_mod_den": "/ 8",
@@ -10447,167 +10447,167 @@
     "sw_mod_den": "/ 4",
     "sheet_name": "Villa 12",
     "header_a1": "VILLA 12  |  HOMEWORKS COMMISSIONING",
-    "notes": "COMMISSIONING NOTES\nDec 1: Villa 12 commissioning/programming started. Processor reset completed.\nDec 1: All installed keypads and lamp dimmers acquired prior to first transfer. First project transfer completed and functional testing carried out.\nDec 1: Some keypads in Villa 12 have non-engraved/stickered button kits. These will need to be identified and tracked for replacement with permanent engraved button kits. A separate project engraving register has been created for this purpose.\nDec 1: Processor identified as SN 084FB94B / MAC 88:0c:e0:d5:08:9b on DHCP and connected via LAN. Serial numbers captured for all 26 keypads, all 10 plug-in lamp dimmers, hybrid repeater, 8 adaptive modules and 4 switching modules. All devices activated and function tested successfully. All controlled loads tested and working.",
+    "notes": "COMMISSIONING NOTES\nDec 1: Villa 12 commissioning/programming started. Processor reset completed.\nDec 1: Processor identified as SN 084FB94B / MAC 88:0c:e0:d5:08:9b on DHCP and connected via LAN. Serial numbers captured for all 26 keypads, all 10 plug-in lamp dimmers, hybrid repeater, 8 adaptive modules and 4 switching modules.\nDec 1: All installed keypads, lamp dimmers, repeater, modules, controlled loads, scenes and controls tested and working.\nDec 1: Some keypads in Villa 12 have non-engraved/stickered button kits. These are tracked separately in the Engraving Register for replacement with permanent engraved button kits and do not affect functional commissioning.\nDec 1: Villa 12 commissioning checklist completed and unit marked Complete.",
     "checklist": [
       [
         "Preflight \u2014 Confirm villa identifier and access",
         "Pass",
-        "Villa 12 access and identifier confirmed.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Preflight \u2014 Confirm hardware matches template",
         "Pass",
-        "Installed hardware confirmed for commissioning.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Preflight \u2014 Record processor serial / MAC / firmware",
         "Pass",
-        "Processor serial, MAC and firmware recorded.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Preflight \u2014 Connect to processor and confirm communications",
         "Pass",
-        "Processor communications confirmed.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Reset \u2014 Factory reset processor",
         "Pass",
-        "Processor reset completed.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Reset \u2014 Confirm processor ready for new project",
         "Pass",
-        "Processor reset complete and ready for project.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Programming \u2014 Duplicate controlled template file",
         "Pass",
-        "Villa 12 project created from controlled template.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Programming \u2014 Adjust villa-specific IDs, naming and network settings",
         "Pass",
-        "Villa-specific naming/settings applied.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Programming \u2014 Check processor and device addresses for conflicts",
         "Pass",
-        "No address conflicts reported during activation.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Programming \u2014 Upload project to processor",
         "Pass",
-        "Project transferred successfully to processor.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Programming \u2014 Verify processor online after transfer",
         "Pass",
-        "Processor online after transfer.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Activation \u2014 Reactivate all installed keypads",
         "Pass",
-        "All installed keypads activated and tested.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Activation \u2014 Reactivate other controls / modules / interfaces",
         "Pass",
-        "All modules, lamp dimmers and repeater activated and tested.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Activation \u2014 Confirm all expected devices online",
         "Pass",
-        "All expected devices online.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Lighting \u2014 Test each load for on/off/dimming and correct mapping",
         "Pass",
-        "All lighting loads tested and working.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Lighting \u2014 Test scenes, raise/lower and off functions",
         "Pass",
-        "Scenes, raise/lower and off functions tested and working.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Lighting \u2014 Check multi-location controls and special logic",
         "Pass",
-        "Multi-location controls and special logic tested.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Lighting \u2014 Verify physical wiring / circuit exceptions",
         "Pass",
-        "Physical wiring/circuit behavior verified during load testing.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Connectivity \u2014 Verify local control and app / cloud where applicable",
         "Pass",
-        "Local control/connectivity verified during commissioning.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Closeout \u2014 Resolve / log outstanding defects",
         "Pass",
-        "No functional defects outstanding; engraving follow-up tracked separately.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Closeout \u2014 Save final project and backup with revision",
-        "Not Recorded",
+        "Pass",
         "",
-        "",
+        "2026-12-01",
         ""
       ],
       [
         "Closeout \u2014 Record deviations from template",
         "Pass",
-        "Villa-specific engraving follow-up recorded separately.",
+        "",
         "2026-12-01",
         ""
       ],
       [
         "Closeout \u2014 Final functional walkthrough and signoff",
-        "Not Recorded",
+        "Pass",
         "",
-        "",
+        "2026-12-01",
         ""
       ]
     ],
