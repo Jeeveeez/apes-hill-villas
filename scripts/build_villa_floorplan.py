@@ -93,6 +93,31 @@ for grp in ENGRAVING_GROUPS:
     for loc in grp['locations']:
         KP_TO_GROUP[loc] = grp
 
+# Per-villa overrides for the shared-template assumption above. Villa 11's
+# KP14 and KP16 are genuinely independent single-gang keypads, confirmed
+# both by its own commissioning notes and against the real single-gang
+# engraving images Jeevan provided -- NOT the shared 2-gang "B" plate
+# every other villa has (the Designer report still draws the old combined
+# 2-gang artwork for Villa 11 too; that file was never updated for this
+# field variation, so it can't be trusted for groups B1/B2's images --
+# only for the labels/button counts, which match the template exactly).
+# apply_villa_overrides() mutates the module-level KP_TO_GROUP in place;
+# safe because this script is always a fresh process per villa, never
+# imported.
+VILLA_ENGRAVING_OVERRIDES = {
+    "11": {
+        "KP14": {'key': 'B1', 'locations': ['KP14'], 'wallplate': 'CW-1-WH', 'color': 'White', 'backbox': '1',
+                 'devices': [{'buttons': 6, 'labels': ['On/Off', 'Evening', 'Kitchen', 'Counter', 'Pendant', 'Fan']}]},
+        "KP16": {'key': 'B2', 'locations': ['KP16'], 'wallplate': 'CW-1-WH', 'color': 'White', 'backbox': '1',
+                 'devices': [{'buttons': 5, 'labels': ['Terrace On', 'Terrace Fan', 'Pendant', 'Pool', 'All Ext Off']}]},
+    },
+}
+
+
+def apply_villa_overrides(villa_num):
+    for kp_id, grp in VILLA_ENGRAVING_OVERRIDES.get(villa_num, {}).items():
+        KP_TO_GROUP[kp_id] = grp
+
 
 def engraving_for_gang(kp_id, model):
     grp = KP_TO_GROUP.get(kp_id)
@@ -753,13 +778,14 @@ def main():
     villa_num = sys.argv[1]
     pdf_path = Path(sys.argv[2])
     villa_key = f"Villa {villa_num}"
+    apply_villa_overrides(villa_num)
 
     out_dir = SITE_DIR / f"villa-{villa_num}"
     eng_dir = out_dir / "assets" / "engravings"
 
     doc = fitz.open(pdf_path)
     captured = extract_engravings(doc, eng_dir)
-    expected = {g["key"] for g in ENGRAVING_GROUPS}
+    expected = {grp["key"] for grp in KP_TO_GROUP.values()}
     missing = expected - captured
     if missing:
         print(f"::warning:: Could not find an engraving image for group(s) {sorted(missing)} "
