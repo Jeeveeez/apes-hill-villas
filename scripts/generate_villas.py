@@ -885,7 +885,7 @@ def build_outstanding_html(villa_key, issues, dense=True):
         return f'<div class="outstanding-list">{inner}</div>'
     return f'<div class="outstanding"><div class="outstanding-head">Before final sign-off</div><div class="outstanding-list">{inner}</div></div>'
 
-VILLAS = ["Villa 2", "Villa 3", "Villa 4", "Villa 5", "Villa 6", "Villa 7", "Villa 9", "Villa 10", "Villa 11", "Villa 14", "Villa 15", "Villa 16"]
+VILLAS = ["Villa 2", "Villa 3", "Villa 4", "Villa 5", "Villa 6", "Villa 7", "Villa 9", "Villa 10", "Villa 11", "Villa 12", "Villa 14", "Villa 15", "Villa 16"]
 
 # Villas whose Designer report package has been processed -- they get a
 # floor-plan page too, and the fleet dashboard shows their report package
