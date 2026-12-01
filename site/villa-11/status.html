@@ -60,11 +60,11 @@ h1.villa-title{
 .status-pill{
   display:flex; align-items:center; justify-content:center; gap:8px; font-family:var(--f-display);
   font-size:15px; letter-spacing:.04em; text-transform:uppercase; font-weight:600;
-  padding:8px 18px; border-radius:999px; background:var(--pend-bg); color:var(--pend);
-  border:1px solid color-mix(in srgb, var(--pend) 35%, transparent);
+  padding:8px 18px; border-radius:999px; background:var(--pass-bg); color:var(--pass);
+  border:1px solid color-mix(in srgb, var(--pass) 35%, transparent);
   width:fit-content; margin:20px auto 0;
 }
-.status-pill .dot{width:8px; height:8px; border-radius:50%; background:var(--pend);}
+.status-pill .dot{width:8px; height:8px; border-radius:50%; background:var(--pass);}
 
 .summary-text{font-size:17px; line-height:1.7; text-align:center; margin:28px auto 0; max-width:50ch; color:var(--ink); font-weight:300;}
 .summary-text strong{font-weight:600;}
@@ -124,19 +124,20 @@ h1.villa-title{
   <div class="top-nav"><a class="btn" href="../index.html">&larr; All Villas</a></div>
   <div class="eyebrow">Apes Hill Hilltop Villas &middot; St. James, Barbados</div>
   <h1 class="villa-title">Villa 11</h1>
-  <div class="status-pill"><span class="dot"></span>In Progress</div>
+  <div class="status-pill"><span class="dot"></span>Complete</div>
 
-  <p class="summary-text">Villa 11 is in progress &mdash; processor reset and commissioning are underway, with 24 of 26 keypads activated and all device serials captured. One villa-specific hardware variation was identified and resolved: unlike every other villa, KP14 and KP16 here are single-gang installations (a 6-button and a 5-button keypad respectively), not the shared 2-gang plate the standard template calls for, so the template's second-gang positions were correctly omitted from the program. Function testing and the remaining checklist items are still ahead.</p>
+  <p class="summary-text">Villa 11 is complete &mdash; all 24 installed keypads, 10 plug-in lamp dimmers, the hybrid repeater, 8 adaptive modules and 4 switching modules are activated and tested working, and the full 23-item checklist has passed with zero defects. The villa-specific hardware variation (KP14 and KP16 are single-gang installations here, not the shared 2-gang plate the standard template calls for) was identified, corrected in the program and closed out. Non-engraved/stickered keypad button kits are tracked separately in the Engraving Register and don't affect functional commissioning. Final project backup and signoff walkthrough still need completing.</p>
   <p class="byline">Worked by Jeevan Panjwani · 12/1/2026</p>
 
   <div class="kpi-row">
     <div class="kpi"><div class="kpi-label">Keypads</div><div class="kpi-value">24<small>/26</small></div></div>
     <div class="kpi"><div class="kpi-label">Modules</div><div class="kpi-value">12<small>/12</small></div></div>
-    <div class="kpi"><div class="kpi-label">Checks passed</div><div class="kpi-value">6<small>/23</small></div></div>
+    <div class="kpi"><div class="kpi-label">Checks passed</div><div class="kpi-value">23<small>/23</small></div></div>
     <div class="kpi"><div class="kpi-label">System faults</div><div class="kpi-value">0</div></div>
   </div>
 
-  <div class="none-outstanding">Nothing outstanding right now.</div>
+  <div class="outstanding"><div class="outstanding-head">Before final sign-off</div><div class="outstanding-list"><div class="outstanding-item"><span class="badge b-pend">Final signoff</span><div>Final project backup and functional walkthrough/signoff still need completing.</div></div>
+<div class="outstanding-item"><span class="badge b-pend">Engraving</span><div>Some keypads have non-engraved/stickered button kits; tracked in a separate engraving register pending permanent kits.</div></div></div></div>
 
   <div class="links">
     <a class="btn btn-primary" href="technical-record.html">View Technical Record &rarr;</a>
