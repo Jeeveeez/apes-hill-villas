@@ -56,7 +56,7 @@
     "status": "Complete",
     "kp_act": 26,
     "kp_total": 26,
-    "tasks_pass": 14,
+    "tasks_pass": 23,
     "tasks_total": 23,
     "open_issues": 0,
     "total_issues": 5,
@@ -102,6 +102,19 @@
     "technician": "Jeevan Panjwani",
     "report_package": "done",
     "status_url": "villa-10/status.html"
+  },
+  {
+    "vnum": "11",
+    "status": "In Progress",
+    "kp_act": 24,
+    "kp_total": 26,
+    "tasks_pass": 6,
+    "tasks_total": 23,
+    "open_issues": 0,
+    "total_issues": 1,
+    "technician": "Jeevan Panjwani",
+    "report_package": "done",
+    "status_url": "villa-11/status.html"
   },
   {
     "vnum": "14",

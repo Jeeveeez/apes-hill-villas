@@ -183,6 +183,7 @@ SUMMARY_TEXT = {
     "Villa 7": "Villa 7 is complete &mdash; all 26 keypads and every programmed load have been tested and are working, and all five previously missing HQR-3PD-1-SW lamp dimmers have since been installed, programmed and function tested. No lamp-dimmer punch-list items remain.",
     "Villa 9": "Villa 9 is fully commissioned &mdash; all 26 keypads, 10 plug-in lamp dimmers, the hybrid repeater, 8 adaptive modules and 4 switching modules are activated and tested working, including a KP16 gang-arrangement correction applied and verified. One item remains outside the Lutron scope: a Bedroom 2 receptacle issue assigned to the Apes Hill electrician.",
     "Villa 10": "Villa 10 is fully commissioned &mdash; all 26 keypads, lamp dimmers, DIN modules, controlled loads, scenes and multi-location controls have been tested and are working, with no outstanding Lutron defects or programming issues currently logged.",
+    "Villa 11": "Villa 11 is in progress &mdash; processor reset and commissioning are underway, with 24 of 26 keypads activated and all device serials captured. One villa-specific hardware variation was identified and resolved: unlike every other villa, KP14 and KP16 here are single-gang installations (a 6-button and a 5-button keypad respectively), not the shared 2-gang plate the standard template calls for, so the template's second-gang positions were correctly omitted from the program. Function testing and the remaining checklist items are still ahead.",
     "Villa 14": "Villa 14 is fully commissioned &mdash; all 26 keypads, both module panels and the full 23-item checklist have passed with zero defects, including a KP16 gang-arrangement correction applied and verified. No outstanding items remain.",
     "Villa 16": "Villa 16 is complete &mdash; all 26 keypads and both module panels are active and tested working, including corrected KP16 gang mapping and extraction-fan output assignments verified in the field. Three bathroom keypads are running on temporary blank 4-button kits while permanent engraved kits are sourced, and the final project backup and signoff still need completing.",
 }
@@ -884,12 +885,12 @@ def build_outstanding_html(villa_key, issues, dense=True):
         return f'<div class="outstanding-list">{inner}</div>'
     return f'<div class="outstanding"><div class="outstanding-head">Before final sign-off</div><div class="outstanding-list">{inner}</div></div>'
 
-VILLAS = ["Villa 2", "Villa 3", "Villa 4", "Villa 5", "Villa 6", "Villa 7", "Villa 9", "Villa 10", "Villa 14", "Villa 15", "Villa 16"]
+VILLAS = ["Villa 2", "Villa 3", "Villa 4", "Villa 5", "Villa 6", "Villa 7", "Villa 9", "Villa 10", "Villa 11", "Villa 14", "Villa 15", "Villa 16"]
 
 # Villas whose Designer report package has been processed -- they get a
 # floor-plan page too, and the fleet dashboard shows their report package
 # as "Processed" instead of "Pending".
-REPORT_PACKAGE_PROCESSED = {"2", "3", "4", "5", "6", "7", "9", "10", "14", "15", "16"}
+REPORT_PACKAGE_PROCESSED = {"2", "3", "4", "5", "6", "7", "9", "10", "11", "14", "15", "16"}
 
 # Status and Technical Record live in the same per-villa folder, so each
 # links to the other with a plain same-folder filename.

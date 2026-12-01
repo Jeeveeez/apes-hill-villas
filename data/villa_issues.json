@@ -494,5 +494,21 @@
       "",
       ""
     ]
+  ],
+  "Villa 11": [
+    [
+      "V11-001",
+      "Villa 11",
+      "KP14 / KP16",
+      "Variation",
+      "Villa 11 differs from the standard villa keypad layout: KP14 and KP16 are single-gang only. KP14 uses one 6-button keypad (HQWD-W6B-WH); KP16 uses one 5-button keypad (HQWD-W5B-WH). The standard second-gang KP14/KP16 devices are not installed and must be omitted from the Villa 11 program/device schedule.",
+      "Low",
+      "Closed",
+      "Jeevan Panjwani",
+      "2026-12-01",
+      "2026-12-01",
+      "",
+      ""
+    ]
   ]
 }

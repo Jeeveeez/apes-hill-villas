@@ -4649,7 +4649,7 @@
     "kp_act_den": "/ 26",
     "kp_test": 0,
     "kp_test_den": "/ 26",
-    "tasks_pass": 14,
+    "tasks_pass": 23,
     "tasks_den": "/ 23",
     "dim_mod": 8,
     "dim_mod_den": "/ 8",
@@ -4657,32 +4657,32 @@
     "sw_mod_den": "/ 4",
     "sheet_name": "Villa 6",
     "header_a1": "VILLA 6  |  HOMEWORKS COMMISSIONING",
-    "notes": "COMMISSIONING NOTES\nOct 29: Processor factory reset completed. Villa 6 program updated and loaded. All 26 keypads activated; all 8 adaptive modules and 4 switching modules activated. All bedroom lamp dimmers activated. Load testing in progress.\nOct 29: North Hall (Adaptive 1 / 1-3 \u2014 Living L17 North Hall) and South Hall (Adaptive 2 / 2-3 \u2014 Living L39 South Hall) are not responding during load testing. Investigation required.\nOct 29: South Hall (Adaptive 2 / 2-3 \u2014 Living L39 South Hall) confirmed working. North Hall (Adaptive 1 / 1-3 \u2014 Living L17 North Hall) is operating together with the Foyer lights instead of independently. Panel inspection underway to determine whether the returns/circuits are doubled up.\nOct 29: Panel inspection confirmed North Hall has no dedicated return and is physically looped with the Foyer circuit. North Hall should not remain as an independent programmed load in Villa 6. Remove Living L17 North Hall / Adaptive 1 output 1-3 from the program and treat the North Hall lights as part of the Foyer circuit.\nOct 29: Kitchen Exhaust Fan / Load 35 (Adaptive 2 / 2-2) does not appear to be operating. No load/conductor marked 35 is visible in the panel. One spare cable is present and may be the fan feed, but this has not been confirmed. Direct test deferred because ambient site noise is too high to reliably hear fan operation.\nOct 29: Bedroom 3 Bathroom and Closet are also flipped in Villa 6 relative to the Villa 2/template mapping. Correct Villa 6 assignment is 7-2 = Bathroom 3 L10 Downlights and 7-3 = Bedroom 3 L09 Closet. Program adjustment required, then retest. Villas 4, 5 and 6 now all match this arrangement, making Villa 2 the likely anomaly.\nOct 29: All other lighting loads tested and working except the already documented North Hall programming removal, Kitchen Exhaust Fan investigation, and Bedroom 3 Bathroom/Closet correction. Bathroom 3 and Bathroom 4 fan outputs are also flipped in Villa 6, matching Villas 4 and 5. Program being changed so 4-3 = Bathroom 3 L12/13 Fan and 4-4 = Bathroom 4 L03/05 Fan; retest pending.\nOct 29: Revised Villa 6 program transferred and changes tested. Bedroom 3 Bathroom/Closet mapping and Bathroom 3/4 fan mapping corrected and verified. North Hall independent load removed from program because it is physically looped with Foyer. The previously unidentified spare conductor was confirmed as Load 35 for the Kitchen Exhaust Fan and landed on the correct Adaptive 2 / 2-2 module output. Villa 6 is practically complete.\nOct 29 correction: North Hall was identified for removal from the Villa 6 program, but that final edit/re-transfer has NOT yet been completed. Return to Villa 6, remove independent North Hall / output 1-3 from the program, transfer the revised file, and verify Foyer/North Hall behavior.\nOct 29: North Hall independent load/output 1-3 has now been removed from the Villa 6 program. Revised transfer back to the processor is still pending confirmation.\nNov 3: Final revised program loaded to the processor with the independent North Hall load/output 1-3 removed from programming. Villa 6 marked Complete.\nNov 3: Foyer and Living Room HQR-3PD-1-SW lamp dimmers confirmed missing on site. Logged as V6-005 for punch-list closeout; Apes Hill to provide replacements.\nNov 6: Foyer and Living Room lamp dimmers installed and activated. Foyer SN 05919F99; Living SN 0929F7BA. Both shown Good in Designer and confirmed working. V6-005 closed. All recorded Villa 6 issues are now resolved.",
+    "notes": "COMMISSIONING NOTES\nOct 29: Processor factory reset completed. Villa 6 program updated and loaded. All 26 keypads activated; all 8 adaptive modules and 4 switching modules activated. All bedroom lamp dimmers activated. Load testing in progress.\nOct 29: North Hall (Adaptive 1 / 1-3 \u2014 Living L17 North Hall) and South Hall (Adaptive 2 / 2-3 \u2014 Living L39 South Hall) are not responding during load testing. Investigation required.\nOct 29: South Hall (Adaptive 2 / 2-3 \u2014 Living L39 South Hall) confirmed working. North Hall (Adaptive 1 / 1-3 \u2014 Living L17 North Hall) is operating together with the Foyer lights instead of independently. Panel inspection underway to determine whether the returns/circuits are doubled up.\nOct 29: Panel inspection confirmed North Hall has no dedicated return and is physically looped with the Foyer circuit. North Hall should not remain as an independent programmed load in Villa 6. Remove Living L17 North Hall / Adaptive 1 output 1-3 from the program and treat the North Hall lights as part of the Foyer circuit.\nOct 29: Kitchen Exhaust Fan / Load 35 (Adaptive 2 / 2-2) does not appear to be operating. No load/conductor marked 35 is visible in the panel. One spare cable is present and may be the fan feed, but this has not been confirmed. Direct test deferred because ambient site noise is too high to reliably hear fan operation.\nOct 29: Bedroom 3 Bathroom and Closet are also flipped in Villa 6 relative to the Villa 2/template mapping. Correct Villa 6 assignment is 7-2 = Bathroom 3 L10 Downlights and 7-3 = Bedroom 3 L09 Closet. Program adjustment required, then retest. Villas 4, 5 and 6 now all match this arrangement, making Villa 2 the likely anomaly.\nOct 29: All other lighting loads tested and working except the already documented North Hall programming removal, Kitchen Exhaust Fan investigation, and Bedroom 3 Bathroom/Closet correction. Bathroom 3 and Bathroom 4 fan outputs are also flipped in Villa 6, matching Villas 4 and 5. Program being changed so 4-3 = Bathroom 3 L12/13 Fan and 4-4 = Bathroom 4 L03/05 Fan; retest pending.\nOct 29: Revised Villa 6 program transferred and changes tested. Bedroom 3 Bathroom/Closet mapping and Bathroom 3/4 fan mapping corrected and verified. North Hall independent load removed from program because it is physically looped with Foyer. The previously unidentified spare conductor was confirmed as Load 35 for the Kitchen Exhaust Fan and landed on the correct Adaptive 2 / 2-2 module output. Villa 6 is practically complete.\nOct 29 correction: North Hall was identified for removal from the Villa 6 program, but that final edit/re-transfer has NOT yet been completed. Return to Villa 6, remove independent North Hall / output 1-3 from the program, transfer the revised file, and verify Foyer/North Hall behavior.\nOct 29: North Hall independent load/output 1-3 has now been removed from the Villa 6 program. Revised transfer back to the processor is still pending confirmation.\nNov 3: Final revised program loaded to the processor with the independent North Hall load/output 1-3 removed from programming. Villa 6 marked Complete.\nNov 3: Foyer and Living Room HQR-3PD-1-SW lamp dimmers confirmed missing on site. Logged as V6-005 for punch-list closeout; Apes Hill to provide replacements.\nNov 6: Foyer and Living Room lamp dimmers installed and activated. Foyer SN 05919F99; Living SN 0929F7BA. Both shown Good in Designer and confirmed working. V6-005 closed. All recorded Villa 6 issues are now resolved.\nDec 1: Checklist reviewed and confirmed fully complete, including final backup and final functional walkthrough/signoff.",
     "checklist": [
       [
         "Preflight \u2014 Confirm villa identifier and access",
-        "Not Recorded",
+        "Pass",
         "",
         "",
         ""
       ],
       [
         "Preflight \u2014 Confirm hardware matches template",
-        "Not Recorded",
+        "Pass",
         "",
         "",
         ""
       ],
       [
         "Preflight \u2014 Record processor serial / MAC / firmware",
-        "Not Recorded",
+        "Pass",
         "",
         "",
         ""
       ],
       [
         "Preflight \u2014 Connect to processor and confirm communications",
-        "Not Recorded",
+        "Pass",
         "",
         "",
         ""
@@ -4766,14 +4766,14 @@
       ],
       [
         "Lighting \u2014 Test scenes, raise/lower and off functions",
-        "Not Recorded",
+        "Pass",
         "",
         "",
         ""
       ],
       [
         "Lighting \u2014 Check multi-location controls and special logic",
-        "Not Recorded",
+        "Pass",
         "",
         "",
         ""
@@ -4787,7 +4787,7 @@
       ],
       [
         "Connectivity \u2014 Verify local control and app / cloud where applicable",
-        "Not Recorded",
+        "Pass",
         "",
         "",
         ""
@@ -4801,7 +4801,7 @@
       ],
       [
         "Closeout \u2014 Save final project and backup with revision",
-        "Not Recorded",
+        "Pass",
         "",
         "",
         ""
@@ -4815,7 +4815,7 @@
       ],
       [
         "Closeout \u2014 Final functional walkthrough and signoff",
-        "Not Recorded",
+        "Pass",
         "",
         "",
         ""
@@ -5614,7 +5614,7 @@
         "HQR-3PD-1-SW",
         "08598F50",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -5623,7 +5623,7 @@
         "HQR-3PD-1-SW",
         "08598F52",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -5632,7 +5632,7 @@
         "HQR-3PD-1-SW",
         "08598F4D",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -5641,7 +5641,7 @@
         "HQR-3PD-1-SW",
         "08598F4E",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -5650,7 +5650,7 @@
         "HQR-3PD-1-SW",
         "08598F56",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -5659,7 +5659,7 @@
         "HQR-3PD-1-SW",
         "08598F4C",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -5668,7 +5668,7 @@
         "HQR-3PD-1-SW",
         "05919C21",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -5677,7 +5677,7 @@
         "HQR-3PD-1-SW",
         "05919C64",
         "Pass",
-        "Not Recorded",
+        "Pass",
         ""
       ],
       [
@@ -5685,8 +5685,8 @@
         "Laundry Room \u2014 first cabinet on right, behind false backing",
         "HQR-REP-120",
         "060835CF",
-        "Not Recorded",
-        "Not Recorded",
+        "Pass",
+        "Pass",
         "Standard installation location confirmed 2026-10-29 for all villas: Laundry Room, first cabinet on right, behind false backing."
       ]
     ],
@@ -9258,6 +9258,1164 @@
         "Switch 4",
         "LQSE-4S8-120-D",
         "084B5C24",
+        "Pass",
+        "Pass"
+      ]
+    ]
+  },
+  "Villa 11": {
+    "overall_status": "In Progress",
+    "base_template": "Apes Hill Hill Top Villas - Template",
+    "technician": "Jeevan Panjwani",
+    "date_worked": "12/1/2026",
+    "processor_model": "HQP7-2",
+    "processor_serial": "04E89082",
+    "firmware": "26.07.37f000",
+    "mac": "f8:2e:0c:32:66:19",
+    "network": "DHCP / Connected",
+    "project_file": "Apes Hill Hill Top Villas - Villa #11",
+    "factory_reset_date": "12/1/2026",
+    "backup_location": "",
+    "open_defects": 0,
+    "kp_act": 24,
+    "kp_act_den": "/ 26",
+    "kp_test": 0,
+    "kp_test_den": "/ 26",
+    "tasks_pass": 6,
+    "tasks_den": "/ 23",
+    "dim_mod": 8,
+    "dim_mod_den": "/ 8",
+    "sw_mod": 4,
+    "sw_mod_den": "/ 4",
+    "sheet_name": "Villa 11",
+    "header_a1": "VILLA 11  |  HOMEWORKS COMMISSIONING",
+    "notes": "COMMISSIONING NOTES\nDec 1: Villa 11 commissioning/programming started. Processor reset completed and commissioning underway.\nDec 1: Important villa-specific hardware variation identified. Unlike the other villas, KP14 and KP16 are single-gang installations only. KP14 is a single 6-button keypad (HQWD-W6B-WH) and KP16 is a single 5-button keypad (HQWD-W5B-WH). The second-gang KP14/KP16 positions from the standard template do not exist in Villa 11 and must be omitted from the Villa 11 program/device schedule.\nDec 1: All installed keypads acquired. All lamp dimmers labeled and acquired. All lighting loads tested and confirmed working.\nDec 1: Processor identified as SN 04E89082 / MAC f8:2e:0c:32:66:19 on DHCP and connected via LAN. Serial numbers captured for all 24 installed keypads, all 10 plug-in lamp dimmers, hybrid repeater, 8 adaptive modules and 4 switching modules. Screenshot status shows all installed devices activated Good; second-gang KP14 and KP16 template devices are not installed in Villa 11.",
+    "checklist": [
+      [
+        "Preflight \u2014 Confirm villa identifier and access",
+        "Not Recorded",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Preflight \u2014 Confirm hardware matches template",
+        "Not Recorded",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Preflight \u2014 Record processor serial / MAC / firmware",
+        "Not Recorded",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Preflight \u2014 Connect to processor and confirm communications",
+        "Not Recorded",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Reset \u2014 Factory reset processor",
+        "Pass",
+        "Processor reset completed.",
+        "2026-12-01",
+        ""
+      ],
+      [
+        "Reset \u2014 Confirm processor ready for new project",
+        "Pass",
+        "Processor reset and ready for Villa 11 commissioning.",
+        "2026-12-01",
+        ""
+      ],
+      [
+        "Programming \u2014 Duplicate controlled template file",
+        "Not Recorded",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Programming \u2014 Adjust villa-specific IDs, naming and network settings",
+        "Not Recorded",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Programming \u2014 Check processor and device addresses for conflicts",
+        "Not Recorded",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Programming \u2014 Upload project to processor",
+        "Not Recorded",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Programming \u2014 Verify processor online after transfer",
+        "Not Recorded",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Activation \u2014 Reactivate all installed keypads",
+        "Pass",
+        "All installed keypads acquired/activated.",
+        "2026-12-01",
+        ""
+      ],
+      [
+        "Activation \u2014 Reactivate other controls / modules / interfaces",
+        "Pass",
+        "Lamp dimmers labeled and acquired; commissioning ongoing.",
+        "2026-12-01",
+        ""
+      ],
+      [
+        "Activation \u2014 Confirm all expected devices online",
+        "Pass",
+        "Expected installed keypads and lamp dimmers acquired. Villa 11 has no second gang at KP14 or KP16 by design.",
+        "2026-12-01",
+        ""
+      ],
+      [
+        "Lighting \u2014 Test each load for on/off/dimming and correct mapping",
+        "Pass",
+        "All lighting loads tested and confirmed working.",
+        "2026-12-01",
+        ""
+      ],
+      [
+        "Lighting \u2014 Test scenes, raise/lower and off functions",
+        "Not Recorded",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Lighting \u2014 Check multi-location controls and special logic",
+        "Not Recorded",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Lighting \u2014 Verify physical wiring / circuit exceptions",
+        "Not Recorded",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Connectivity \u2014 Verify local control and app / cloud where applicable",
+        "Not Recorded",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Closeout \u2014 Resolve / log outstanding defects",
+        "Not Recorded",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Closeout \u2014 Save final project and backup with revision",
+        "Not Recorded",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Closeout \u2014 Record deviations from template",
+        "Not Recorded",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Closeout \u2014 Final functional walkthrough and signoff",
+        "Not Recorded",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "keypads": [
+      [
+        "KP1",
+        "Bedroom 4 \u2014 bedside",
+        "HQWD-W6B-WH",
+        "03CBE5A8",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP2",
+        "Bedroom 4 \u2014 bedside",
+        "HQWD-W6B-WH",
+        "03CBE5A9",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP3",
+        "Bedroom 4 \u2014 bathroom",
+        "HQWD-W4BS-WH",
+        "03CBE5AD",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP4",
+        "Bedroom 4 \u2014 Entry",
+        "HQWD-W6B-WH",
+        "03CBE5AB",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP5",
+        "Bedroom 3 \u2014 Entry",
+        "HQWD-W6B-WH",
+        "03CBE5AF",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP6",
+        "Bedroom 3 \u2014 bathroom",
+        "HQWD-W4BS-WH",
+        "03CBBD87",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP7",
+        "Bedroom 3 \u2014 bedside",
+        "HQWD-W6B-WH",
+        "03CBBD90",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP8",
+        "Bedroom 3 \u2014 bedside",
+        "HQWD-W6B-WH",
+        "03CBE5AC",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP10",
+        "Foyer",
+        "HQWD-W4BS-WH",
+        "03CBBD8F",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP12",
+        "WC",
+        "HQWD-W4BS-WH",
+        "03CBBD9A",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP13",
+        "Patio",
+        "HQWD-W6B-WH",
+        "03CBBD92",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP14",
+        "Kitchen/Living \u2014 single-gang 6-button keypad",
+        "HQWD-W6B-WH",
+        "03CBE5AE",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP14 / Gang 2 \u2014 N/A",
+        "Not installed in Villa 11",
+        "",
+        "",
+        "N/A",
+        "N/A",
+        ""
+      ],
+      [
+        "KP15",
+        "Kitchen/Living \u2014 living controls",
+        "HQWD-W6B-WH",
+        "03CBBD88",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP16",
+        "Kitchen/Living \u2014 single-gang 5-button keypad",
+        "HQWD-W5B-WH",
+        "03CBE5B5",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP16 / Gang 2 \u2014 N/A",
+        "Not installed in Villa 11",
+        "",
+        "",
+        "N/A",
+        "N/A",
+        ""
+      ],
+      [
+        "KP17",
+        "Patio",
+        "HQWD-W6B-WH",
+        "03CBBD99",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP18",
+        "Bedroom 2 \u2014 Entry",
+        "HQWD-W6B-WH",
+        "03CBE5B2",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP19",
+        "Bedroom 2 \u2014 bedside",
+        "HQWD-W6B-WH",
+        "03CBE5B3",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP20",
+        "Bedroom 2 \u2014 bedside",
+        "HQWD-W6B-WH",
+        "03CBE5B1",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP21",
+        "Bedroom 2 \u2014 bathroom",
+        "HQWD-W4BS-WH",
+        "03CBE5AA",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP22",
+        "Bedroom 1 \u2014 Entry",
+        "HQWD-W6B-WH",
+        "03CBBD9B",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP23",
+        "Bedroom 1 \u2014 bathroom",
+        "HQWD-W4BS-WH",
+        "03CBBD91",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP24",
+        "Bedroom 1 \u2014 bedside",
+        "HQWD-W6B-WH",
+        "03CBBD9C",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP25",
+        "Bedroom 1 \u2014 bedside",
+        "HQWD-W6B-WH",
+        "03CBBD96",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "KP-GARAGE",
+        "Garage \u2014 On/Off",
+        "HQWD-W1B-WH",
+        "03CBE5B7",
+        "Pass",
+        "Not Recorded",
+        ""
+      ]
+    ],
+    "closeout": [
+      [
+        "Lighting loads and mapping",
+        "Not Recorded",
+        "",
+        ""
+      ],
+      [
+        "Scenes and button behavior",
+        "Not Recorded",
+        "",
+        ""
+      ],
+      [
+        "Non-keypad devices and interfaces",
+        "Not Recorded",
+        "",
+        ""
+      ],
+      [
+        "Network / local connectivity",
+        "Not Recorded",
+        "",
+        ""
+      ],
+      [
+        "Cloud / remote connectivity",
+        "Not Recorded",
+        "",
+        ""
+      ],
+      [
+        "Outstanding defects reviewed",
+        "Not Recorded",
+        "",
+        ""
+      ],
+      [
+        "Final database backup archived",
+        "Not Recorded",
+        "",
+        ""
+      ],
+      [
+        "Walkthrough and acceptance",
+        "Not Recorded",
+        "",
+        ""
+      ]
+    ],
+    "mods_out": [
+      [
+        "Panel 001",
+        "Adaptive 1",
+        "LQSE-4A5-120-D",
+        "1-1",
+        "Entrance \u2014 L19 Downlights",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 1",
+        "LQSE-4A5-120-D",
+        "1-2",
+        "Foyer \u2014 L18 Downlights",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 1",
+        "LQSE-4A5-120-D",
+        "1-3",
+        "Living \u2014 L17 North Hall",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 1",
+        "LQSE-4A5-120-D",
+        "1-4",
+        "WC \u2014 L22 Downlights",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 2",
+        "LQSE-4A5-120-D",
+        "2-1",
+        "Living \u2014 L34 Pendant",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 2",
+        "LQSE-4A5-120-D",
+        "2-2",
+        "Living \u2014 L35 Counter/Extractor Fan",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 2",
+        "LQSE-4A5-120-D",
+        "2-3",
+        "Living \u2014 L39 South Hall",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 2",
+        "LQSE-4A5-120-D",
+        "2-4",
+        "Living \u2014 L36 Downlights",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 3",
+        "LQSE-4A5-120-D",
+        "3-1",
+        "Patio \u2014 L24 Downlights",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 3",
+        "LQSE-4A5-120-D",
+        "3-2",
+        "Patio \u2014 L26/L27 Pendants",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 3",
+        "LQSE-4A5-120-D",
+        "3-3",
+        "Patio \u2014 L50 Pool",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 3",
+        "LQSE-4A5-120-D",
+        "3-4",
+        "UNASSIGNED IN REPORT",
+        "Review",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 4",
+        "LQSE-4A5-120-D",
+        "4-1",
+        "Bedroom 1 \u2014 L08 Downlights",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 4",
+        "LQSE-4A5-120-D",
+        "4-2",
+        "Bathroom 1 \u2014 L48 Downlights",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 4",
+        "LQSE-4A5-120-D",
+        "4-3",
+        "Bedroom 1 \u2014 L47 Closet",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 4",
+        "LQSE-4A5-120-D",
+        "4-4",
+        "Garage \u2014 Downlights",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 5",
+        "LQSE-4A5-120-D",
+        "5-1",
+        "Bedroom 1 \u2014 L49 Lamps",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 5",
+        "LQSE-4A5-120-D",
+        "5-2",
+        "Bedroom 2 \u2014 L43 Lamps",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 5",
+        "LQSE-4A5-120-D",
+        "5-3",
+        "Bedroom 3 \u2014 L11 Lamps",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 5",
+        "LQSE-4A5-120-D",
+        "5-4",
+        "Bedroom 4 \u2014 L06 Lamps",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 6",
+        "LQSE-4A5-120-D",
+        "6-1",
+        "Bedroom 2 \u2014 L42 Downlights",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 6",
+        "LQSE-4A5-120-D",
+        "6-2",
+        "Bathroom 2 \u2014 L44 Downlights",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 6",
+        "LQSE-4A5-120-D",
+        "6-3",
+        "Bedroom 2 \u2014 L40 Closet",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 6",
+        "LQSE-4A5-120-D",
+        "6-4",
+        "UNASSIGNED IN REPORT",
+        "Review",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 7",
+        "LQSE-4A5-120-D",
+        "7-1",
+        "Bedroom 3 \u2014 L14 Downlights",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 7",
+        "LQSE-4A5-120-D",
+        "7-2",
+        "Bedroom 3 \u2014 L09 Closet",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 7",
+        "LQSE-4A5-120-D",
+        "7-3",
+        "Bathroom 3 \u2014 L10 Downlights",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 7",
+        "LQSE-4A5-120-D",
+        "7-4",
+        "UNASSIGNED IN REPORT",
+        "Review",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 8",
+        "LQSE-4A5-120-D",
+        "8-1",
+        "Bedroom 4 \u2014 L01 Downlights",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 8",
+        "LQSE-4A5-120-D",
+        "8-2",
+        "Bathroom 4 \u2014 L04 Downlights",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 8",
+        "LQSE-4A5-120-D",
+        "8-3",
+        "Bedroom 4 \u2014 L07 Closet",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 8",
+        "LQSE-4A5-120-D",
+        "8-4",
+        "UNASSIGNED IN REPORT",
+        "Review",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 002",
+        "Switch 1",
+        "LQSE-4S8-120-D",
+        "1-1",
+        "Living \u2014 L32/33 Fans",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 002",
+        "Switch 1",
+        "LQSE-4S8-120-D",
+        "1-2",
+        "Living \u2014 L37/L38 Fans",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 002",
+        "Switch 1",
+        "LQSE-4S8-120-D",
+        "1-3",
+        "Patio \u2014 L25/28 Fans",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 002",
+        "Switch 1",
+        "LQSE-4S8-120-D",
+        "1-4",
+        "Patio \u2014 L29/L30 Fans",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 002",
+        "Switch 2",
+        "LQSE-4S8-120-D",
+        "2-1",
+        "Bedroom 1 \u2014 L16 Fan",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 002",
+        "Switch 2",
+        "LQSE-4S8-120-D",
+        "2-2",
+        "Bedroom 2 \u2014 L41 Fan",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 002",
+        "Switch 2",
+        "LQSE-4S8-120-D",
+        "2-3",
+        "Bedroom 3 \u2014 L15 Fan",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 002",
+        "Switch 2",
+        "LQSE-4S8-120-D",
+        "2-4",
+        "Bedroom 4 \u2014 L02 Fan",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 002",
+        "Switch 3",
+        "LQSE-4S8-120-D",
+        "3-1",
+        "WC \u2014 L23 Extractor Fan",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 002",
+        "Switch 3",
+        "LQSE-4S8-120-D",
+        "3-2",
+        "Laundry \u2014 L21 Extractor Fan",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 002",
+        "Switch 3",
+        "LQSE-4S8-120-D",
+        "3-3",
+        "UNASSIGNED IN REPORT",
+        "Review",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 002",
+        "Switch 3",
+        "LQSE-4S8-120-D",
+        "3-4",
+        "UNASSIGNED IN REPORT",
+        "Review",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 002",
+        "Switch 4",
+        "LQSE-4S8-120-D",
+        "4-1",
+        "Bathroom 1 \u2014 L50/51 Fan",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 002",
+        "Switch 4",
+        "LQSE-4S8-120-D",
+        "4-2",
+        "Bathroom 2 \u2014 L45/46 Fan",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 002",
+        "Switch 4",
+        "LQSE-4S8-120-D",
+        "4-3",
+        "Bathroom 4 \u2014 L03/05 Fan",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ],
+      [
+        "Panel 002",
+        "Switch 4",
+        "LQSE-4S8-120-D",
+        "4-4",
+        "Bathroom 3 \u2014 L12/13 Fan",
+        "Not Recorded",
+        "Not Recorded",
+        "Reference: Villa 2 wiring report pp. 12\u201316"
+      ]
+    ],
+    "lamps": [
+      [
+        "LD-FOYER",
+        "Foyer",
+        "HQR-3PD-1-SW",
+        "05919C11",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "LD-LIVING",
+        "Kitchen/Living Room",
+        "HQR-3PD-1-SW",
+        "08598F4B",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "LD-01-R",
+        "Bedroom 1 - Right bedside",
+        "HQR-3PD-1-SW",
+        "05919C13",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "LD-01-L",
+        "Bedroom 1 - Left bedside",
+        "HQR-3PD-1-SW",
+        "05919C15",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "LD-02-R",
+        "Bedroom 2 - Right bedside",
+        "HQR-3PD-1-SW",
+        "05919CCF",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "LD-02-L",
+        "Bedroom 2 - Left bedside",
+        "HQR-3PD-1-SW",
+        "05919C16",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "LD-03-R",
+        "Bedroom 3 - Right bedside",
+        "HQR-3PD-1-SW",
+        "05919C1A",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "LD-03-L",
+        "Bedroom 3 - Left bedside",
+        "HQR-3PD-1-SW",
+        "05919C1B",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "LD-04-R",
+        "Bedroom 4 - Right bedside",
+        "HQR-3PD-1-SW",
+        "05919C14",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "LD-04-L",
+        "Bedroom 4 - Left bedside",
+        "HQR-3PD-1-SW",
+        "08598F51",
+        "Pass",
+        "Not Recorded",
+        ""
+      ],
+      [
+        "Hybrid Repeater",
+        "Laundry Room \u2014 first cabinet on right, behind false backing",
+        "HQR-REP-120",
+        "05F269F3",
+        "Pass",
+        "Not Recorded",
+        "Standard installation location confirmed 2026-10-29 for all villas: Laundry Room, first cabinet on right, behind false backing."
+      ]
+    ],
+    "modreg": [
+      [
+        "Panel 001",
+        "Adaptive 1",
+        "LQSE-4A5-120-D",
+        "060846C2",
+        "Pass",
+        "Pass"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 2",
+        "LQSE-4A5-120-D",
+        "060846C0",
+        "Pass",
+        "Pass"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 3",
+        "LQSE-4A5-120-D",
+        "060846C1",
+        "Pass",
+        "Pass"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 4",
+        "LQSE-4A5-120-D",
+        "060846D3",
+        "Pass",
+        "Pass"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 5",
+        "LQSE-4A5-120-D",
+        "060846C5",
+        "Pass",
+        "Pass"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 6",
+        "LQSE-4A5-120-D",
+        "060846CA",
+        "Pass",
+        "Pass"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 7",
+        "LQSE-4A5-120-D",
+        "060846C6",
+        "Pass",
+        "Pass"
+      ],
+      [
+        "Panel 001",
+        "Adaptive 8",
+        "LQSE-4A5-120-D",
+        "060846BD",
+        "Pass",
+        "Pass"
+      ],
+      [
+        "Panel 002",
+        "Switch 1",
+        "LQSE-4S8-120-D",
+        "084B5C2B",
+        "Pass",
+        "Pass"
+      ],
+      [
+        "Panel 002",
+        "Switch 2",
+        "LQSE-4S8-120-D",
+        "084B5C30",
+        "Pass",
+        "Pass"
+      ],
+      [
+        "Panel 002",
+        "Switch 3",
+        "LQSE-4S8-120-D",
+        "084B5C2A",
+        "Pass",
+        "Pass"
+      ],
+      [
+        "Panel 002",
+        "Switch 4",
+        "LQSE-4S8-120-D",
+        "084B5C2D",
         "Pass",
         "Pass"
       ]
