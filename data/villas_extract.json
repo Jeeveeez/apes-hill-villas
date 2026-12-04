@@ -6953,10 +6953,10 @@
     "technician": "Jeevan Panjwani",
     "date_worked": "12/4/2026",
     "processor_model": "HQP7-2",
-    "processor_serial": "",
+    "processor_serial": "086755F3",
     "firmware": "26.07.37f000",
-    "mac": "",
-    "network": "",
+    "mac": "b8:3d:f6:5a:0e:c0",
+    "network": "DHCP / Connected",
     "project_file": "Apes Hill Hill Top Villas - Villa #8",
     "factory_reset_date": "",
     "backup_location": "",
@@ -6973,7 +6973,7 @@
     "sw_mod_den": "/ 4",
     "sheet_name": "Villa 8",
     "header_a1": "VILLA 8  |  HOMEWORKS COMMISSIONING",
-    "notes": "COMMISSIONING NOTES\nDec 4: Villa 8 commissioning/programming completed.\nDec 4: KP16 physical two-gang arrangement is flipped relative to the controlled template: 5-button keypad is on the LEFT and 6-button keypad is on the RIGHT. Villa 8 programming was adjusted to match the installed positions and retested successfully.\nDec 4: Serial numbers captured for all 26 keypads, 10 plug-in lamp dimmers, hybrid repeater, 8 adaptive modules and 4 switching modules.\nDec 4: All devices, controlled loads, scenes and keypad functions tested and working. Villa 8 checklist completed and unit signed off as Complete.\nDec 4: KP23 is the only non-engraved keypad identified in Villa 8; replacement engraved button kit is tracked separately in the Engraving Register.",
+    "notes": "COMMISSIONING NOTES\nDec 4: Villa 8 commissioning/programming completed.\nDec 4: KP16 physical two-gang arrangement is flipped relative to the controlled template: 5-button keypad is on the LEFT and 6-button keypad is on the RIGHT. Villa 8 programming was adjusted to match the installed positions and retested successfully.\nDec 4: Processor identified as SN 086755F3 / MAC b8:3d:f6:5a:0e:c0 on DHCP and connected via LAN.\nDec 4: Serial numbers captured for all 26 keypads, 10 plug-in lamp dimmers, hybrid repeater, 8 adaptive modules and 4 switching modules.\nDec 4: All devices, controlled loads, scenes and keypad functions tested and working. Villa 8 checklist completed and unit signed off as Complete.\nDec 4: KP23 is the only non-engraved keypad identified in Villa 8; replacement engraved button kit is tracked separately in the Engraving Register.",
     "checklist": [
       [
         "Preflight \u2014 Confirm villa identifier and access",
