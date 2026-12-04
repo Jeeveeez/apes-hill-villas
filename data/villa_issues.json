@@ -510,5 +510,21 @@
       "",
       ""
     ]
+  ],
+  "Villa 8": [
+    [
+      "V8-001",
+      "Villa 8",
+      "KP16 / Gang 1 & Gang 2",
+      "Programming Change",
+      "KP16 physical arrangement differs from template: LEFT = 5-button and RIGHT = 6-button. Villa 8 program adjusted to match installed positions and retested successfully.",
+      "Low",
+      "Closed",
+      "Jeevan Panjwani",
+      "2026-12-04",
+      "2026-12-04",
+      "",
+      ""
+    ]
   ]
 }
