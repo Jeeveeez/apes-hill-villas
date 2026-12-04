@@ -187,6 +187,7 @@ SUMMARY_TEXT = {
     "Villa 14": "Villa 14 is fully commissioned &mdash; all 26 keypads, both module panels and the full 23-item checklist have passed with zero defects, including a KP16 gang-arrangement correction applied and verified. No outstanding items remain.",
     "Villa 16": "Villa 16 is complete &mdash; all 26 keypads and both module panels are active and tested working, including corrected KP16 gang mapping and extraction-fan output assignments verified in the field. Three bathroom keypads are running on temporary blank 4-button kits while permanent engraved kits are sourced, and the final project backup and signoff still need completing.",
     "Villa 12": "Villa 12 is fully commissioned &mdash; all 26 keypads, 10 plug-in lamp dimmers, the hybrid repeater, 8 adaptive modules and 4 switching modules are activated and tested working, and the full 23-item checklist has passed with zero defects. Some keypads are fitted with non-engraved/stickered button kits rather than permanent engraved ones; these are tracked separately in the Engraving Register and don't affect functional commissioning. Final project backup and signoff walkthrough still need completing.",
+    "Villa 8": "Villa 8 is fully commissioned &mdash; all 26 keypads, 10 plug-in lamp dimmers, the hybrid repeater, 8 adaptive modules and 4 switching modules are activated and tested working, and the full 23-item checklist has passed with zero defects. KP16's physical two-gang arrangement is flipped relative to the template (5-button on the left, 6-button on the right); the program was adjusted to match the installed positions and retested. KP23 is the only non-engraved keypad identified; its replacement engraved kit is tracked separately in the Engraving Register.",
 }
 # Supplementary outstanding items NOT tracked as rows in the Issues &
 # Changes tab (checklist/closeout gaps, external dependencies mentioned
@@ -209,6 +210,10 @@ OUTSTANDING = {
     "Villa 12": [
         ("b-pend", "Final signoff", "Final project backup and functional walkthrough/signoff still need completing."),
         ("b-pend", "Engraving", "Some keypads have non-engraved/stickered button kits; tracked in a separate engraving register pending permanent kits."),
+    ],
+    "Villa 8": [
+        ("b-pend", "Final signoff", "Final project backup and functional walkthrough/signoff still need completing."),
+        ("b-pend", "Engraving", "KP23 has a non-engraved button kit; tracked in a separate engraving register pending a permanent kit."),
     ],
 }
 
@@ -899,7 +904,7 @@ VILLAS = ["Villa 2", "Villa 3", "Villa 4", "Villa 5", "Villa 6", "Villa 7", "Vil
 # Villas whose Designer report package has been processed -- they get a
 # floor-plan page too, and the fleet dashboard shows their report package
 # as "Processed" instead of "Pending".
-REPORT_PACKAGE_PROCESSED = {"2", "3", "4", "5", "6", "7", "9", "10", "11", "12", "14", "15", "16"}
+REPORT_PACKAGE_PROCESSED = {"2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "14", "15", "16"}
 
 # Status and Technical Record live in the same per-villa folder, so each
 # links to the other with a plain same-folder filename.
